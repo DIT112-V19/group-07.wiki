@@ -1,5 +1,5 @@
 # Functional Requirements
-* Static
-* Adaptive (sonar)
+- Static
+- Adaptive (sonar)
 
 # Non-Functional Requirements
