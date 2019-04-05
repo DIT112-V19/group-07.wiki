@@ -5,6 +5,6 @@
 
 
 # Non-Functional Requirements
-- The vehicle cannot deviate more than 5 degrees while moving in a straight line
-- The vehicle shall come to a full stop within maximum of 2 seconds while driving at 1.5km/h
-- 
+- The vehicle cannot deviate more than 5 degrees while moving in a straight line for 95% of the time
+- The vehicle shall come to a full stop within maximum of 2 seconds while driving at at least 1.5km/h
+
