@@ -3,6 +3,7 @@
 - The system should be able to detect the free parking slots
 - The car shall avoid collisions with the nearby cars when autonomously parking
 
-
 # Non-Functional Requirements
 - The car should be able to perform complete parking within 1 minute
+- The car should be able to perform parallel parking within 1 minute
+- The car should avoid collision at least 95% of the time
