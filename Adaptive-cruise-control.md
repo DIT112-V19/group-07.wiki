@@ -1,5 +1,7 @@
 # Functional Requirements
-- The car should be able to calculate the speed of the object moving in front of it
-- The car shall be able to adapt its speed to the object in front of it
+- The car should be able to calculate the speed of the vehicle moving in front of it
+- The car should be able to adjust its speed to match the speed of the vehicle moving in front of it
+- The system shall allow the user to set a distance, at which the car will follow the vehicle moving in front of it
 
 # Non-Functional Requirements
+- The car will deviate from set following distance by not more than 3 cm
