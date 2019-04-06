@@ -5,4 +5,4 @@
 
 # Non-Functional Requirements
 - The car should be able to brake within 20 cm of the detected object
-- The car should be able to move again when the distance between the object is 30 or more centimeters
+- The car should be able to move again when the distance between the vehicle and the object is 30cm or more
