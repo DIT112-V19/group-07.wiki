@@ -5,5 +5,5 @@
 - The system shall allow the car to parallel park using gestures
 
 # Non-Functional Requirements
-- The system shall correctly identify gestures with at least 80% accuracy 
-- The system shall respond to a specific gesture within 1 second
+- The system shall correctly identify gestures with at least 85% accuracy 
+- The system shall respond to a specific registered gesture within 1 second
