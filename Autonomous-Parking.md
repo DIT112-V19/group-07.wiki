@@ -6,4 +6,4 @@
 # Non-Functional Requirements
 - The car should be able to perform complete parking within 1 minute
 - The car should be able to perform parallel parking within 1 minute
-- The car should avoid collision with at least a 95% success rate each parking attempt
+- The car should avoid collision with surrounding objects at least 95 % of the times
