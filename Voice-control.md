@@ -5,5 +5,5 @@
 - The system shall allow the car to turn on autopilot using voice commands
 
 # Non-Functional Requirements
-- The system shall correctly identify the voice commands 65% of the time 
+- The system shall correctly identify voice commands with at least 65% accuracy 
 - The system shall respond to a specific voice command correctly 70% of the time within 5 seconds
