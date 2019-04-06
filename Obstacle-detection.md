@@ -5,4 +5,4 @@
 
 # Non-Functional Requirements
 - The car should be able to correctly identify an obstacle 95 % of the times
-- The car should be able to brake within 20 cm of the detected object
+- The car should be able to brake within 10 cm of the detected object
