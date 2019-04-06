@@ -4,4 +4,5 @@
 - The system shall allow the user to set a distance, at which the car will follow the vehicle moving in front of it
 
 # Non-Functional Requirements
-- The car will deviate from set following distance by not more than 3 cm
+- The car will deviate from set following distance by not more than 3 cm for 90% of the time
+- The car will adjust to the speed of the vehicle in front of it in no more than 2 seconds 
