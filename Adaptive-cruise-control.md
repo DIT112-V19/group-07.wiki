@@ -7,4 +7,5 @@
 - The car will adjust to the speed of the vehicle in front of it in no more than 2 seconds 
 
 # Example
-If the user wants the car to follow them they can turn on adaptive cruise control and walk infront of the car.
+If the user wants the car to follow them they can turn on adaptive cruise control and walk infront of the car. 
+This is especially useful if the user is to tired to carry the car.
