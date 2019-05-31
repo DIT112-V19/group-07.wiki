@@ -1,1 +1,2 @@
 Welcome to the group-07 wiki!
+This wiki shows the features implemented in our SmartCar! Our SmartCar has various features that are needed in a modern-day vehicle. These features are Cruise Control, Autonomous Parking, Obstacle detection and avoidance, Tilt Control and a means of controlling the car with the use of an app on an android smartphone. 
