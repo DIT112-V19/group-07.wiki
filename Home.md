@@ -7,4 +7,6 @@ Our SmartCar has various features that are needed in a modern-day vehicle. These
 - Autonomous Parking 
 - Obstacle detection and avoidance 
 - Tilt Control 
+
+
 The car can also be controlled seamlessly with an app on a android smartphone
