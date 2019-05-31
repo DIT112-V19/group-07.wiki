@@ -5,3 +5,6 @@
 
 # Non-Functional Requirements
 - The system shall respond to the user inputs instantly for at least 95% of the time.  
+
+# Example 
+Where the sensors will fail the user can take control of the car and manoeuvre it themselves. This is useful if the sensors are not able to detect an obstacle
