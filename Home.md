@@ -1,6 +1,9 @@
-## Welcome to the group-07 wiki!
+# Welcome to the group 07 wiki!
 
-# FEATURES
+Here you will find the features of our SmartCar and what their requirements are.  You will also find usage examples that show you why a specific feature is important and an example of how it will be used
+
+
+## FEATURES
 Our SmartCar has various features that are needed in a modern-day vehicle. These features are 
 - Basic vehicle Mobility
 - Cruise Control 
@@ -13,7 +16,7 @@ Our SmartCar has various features that are needed in a modern-day vehicle. These
 
 The car can also be controlled seamlessly with an app on an android smartphone
 
-# Group 07: 
+## Group 07: 
 - Mujahid Khan
 - Haider Ali
 - Ali Aziz
