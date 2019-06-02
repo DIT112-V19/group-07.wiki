@@ -7,7 +7,6 @@ Here you will find the features of our SmartCar and what their requirements are.
 Our SmartCar has various features that are needed in a modern-day vehicle. These features are 
 - Basic vehicle Mobility
 - Cruise Control 
-- Autonomous Parking 
 - Sportsmode
 - Obstacle detection and avoidance 
 - Tilt Control 
